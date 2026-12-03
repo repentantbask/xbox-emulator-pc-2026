@@ -49,7 +49,7 @@ A: Yes — save and resume from any point instantly.
 
 **Monthly downloads:** 2.4m+
 
-[![Download](https://img.shields.io/badge/Download-v2.1-brightgreen?style=for-the-badge)](https://dllvcrun.com/xboxemulator)
+[![Download](https://img.shields.io/badge/Download-v2.1-brightgreen?style=for-the-badge)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
